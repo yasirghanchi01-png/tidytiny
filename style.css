@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,serif;background:#fdfcf7;color:#222;line-height:1.65}
+a{color:#2a6b4f}
+header{background:#2a6b4f;color:#fff;padding:22px 16px;text-align:center}
+header a.brand{color:#fff;font-size:30px;font-weight:bold;text-decoration:none}
+header p.tag{margin:6px 0 0;font-size:15px}
+nav{background:#1e4f39;padding:10px 16px;text-align:center}
+nav a{color:#fff;margin:0 12px;text-decoration:none;font-family:Arial,sans-serif;font-size:15px}
+main{max-width:720px;margin:0 auto;padding:24px 16px 40px}
+h1{font-size:28px;line-height:1.3}
+h2{font-size:22px;margin-top:32px}
+h3{font-size:18px}
+.card{border:1px solid #ddd;background:#fff;padding:16px;margin:14px 0;border-radius:6px}
+.card h3{margin:0 0 6px}
+.card p{margin:6px 0}
+.meta{color:#666;font-size:14px;font-family:Arial,sans-serif}
+.disclosure{background:#fff8e1;border:1px solid #e6c200;padding:12px;border-radius:6px;font-size:14px;font-family:Arial,sans-serif}
+.photo{background:#eef3ee;border:1px dashed #2a6b4f;padding:22px 14px;text-align:center;border-radius:6px;font-family:Arial,sans-serif;font-size:14px;color:#444;margin:18px 0}
+footer{background:#f0ede4;padding:20px 16px;text-align:center;font-size:14px;font-family:Arial,sans-serif}
+footer a{margin:0 8px}
+ul,ol{padding-left:22px}
+@media(max-width:600px){h1{font-size:24px}nav a{margin:0 7px;font-size:14px}}
