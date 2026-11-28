@@ -8,8 +8,8 @@ Status: files ready, NOT deployed live, NO GitHub repo created, NO domain bought
 - 10 articles, each 550-700 words, from keywords-articles.md. No em dashes. No invented prices, sizes, or product claims. Affiliate disclosure on each article page.
 - Light theme, English, mobile-friendly, no external fonts, no JavaScript, no tracking at launch.
 
-## Images: NOT included yet
-No AI-generated room photos were used. Each article page has a photo placeholder naming the Pixabay/Pexels search terms to use. Add real stock photos before launch, one per article, cropped for the page. Pin images are separate (1000x1500, made with scripts/make_pin.py at pin time).
+## Images: INCLUDED (28 Nov 2026)
+Logo + one hero image per article, generated with ChatGPT at Yasir's instruction, compressed to 1200px JPEG (102-166 KB each) in images/. Logo is 512px PNG. Pin images are separate (1000x1500, made with scripts/make_pin.py at pin time).
 
 ## Future custom domain (do NOT buy yet)
 When traffic grows, buy a short .com domain and:
